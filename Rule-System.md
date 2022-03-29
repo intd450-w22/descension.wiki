@@ -2,6 +2,9 @@
 ### Table of Contents
 * [Overview](#overview) 
 * [Components](#components) 
+  * [Facts](#facts)
+  * [Queries](#queries)
+  * [Rules](#rules)
 * [Adding New Facts](#adding-new-facts) 
 
 
